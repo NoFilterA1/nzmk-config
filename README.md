@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="VTwin: Corne 42 на ZMK" width="100%">
+</p>
+
 <div align="center">
 
 # ⌨️ VTwin — Corne 42 на ZMK
